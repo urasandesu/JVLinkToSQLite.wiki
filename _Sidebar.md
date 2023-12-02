@@ -1,3 +1,3 @@
-* [はじめに](Home.md)
-  * [NL_CC_INFO テーブル](NL_CC_INFO.md)
+* [はじめに](https://github.com/urasandesu/JVLinkToSQLite/wiki/Home)
+  * [NL_CC_INFO テーブル](https://github.com/urasandesu/JVLinkToSQLite/wiki/NL_CC_INFO)
   
