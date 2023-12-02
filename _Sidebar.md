@@ -1,3 +1,3 @@
-* [�͂��߂�](Home.md)
-  * [NL_CC_INFO �e�[�u��](NL_CC_INFO.md)
+* [はじめに](Home.md)
+  * [NL_CC_INFO テーブル](NL_CC_INFO.md)
   
