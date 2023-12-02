@@ -1,4 +1,3 @@
-# NL_CC_INFO テーブル
 ※コメント内の「コード表」は、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」の「コード表」を指していますので、そちらをご参照ください。
 ```sql
 create table if not exists NL_CC_INFO( 
