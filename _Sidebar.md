@@ -1,4 +1,5 @@
 * [JVLinkToSQLite とは](https://github.com/urasandesu/JVLinkToSQLite/wiki/Home)
+* [簡単な使い方](https://github.com/urasandesu/JVLinkToSQLite/wiki/Getting-Started)
   * [NL_TK_TOKUUMA テーブル](https://github.com/urasandesu/JVLinkToSQLite/wiki/NL_TK_TOKUUMA)
   * [NL_TK_TokuUmaInfo テーブル](https://github.com/urasandesu/JVLinkToSQLite/wiki/NL_TK_TokuUmaInfo)
   * [NL_RA_RACE テーブル](https://github.com/urasandesu/JVLinkToSQLite/wiki/NL_RA_RACE)
