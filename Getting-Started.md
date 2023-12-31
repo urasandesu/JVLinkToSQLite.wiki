@@ -20,7 +20,8 @@
 4. `JVLinkToSQLiteArtifact` フォルダは、わかりやすい名前にしたり、お好きな場所に配置していただいて構いません。以降の説明においては、このフォルダを `JVLinkToSQLite` にリネームし、C ドライブ直下に配置した上で、PowerShell から実行するものとしています。  
 ![Prepare JVLinkToSQLite execution](Images/GETTIN_tilde_1/Prepare_JVLinkToSQLite_execution.png)
 5. オプション無しでコマンドを投入し、以下のようなヘルプ メッセージが表示されれば実行可能となります：
-```powershell
+
+```
 PS C:\JVLinkToSQLite> .\jvlinktosqlite
 JVLinkToSQLite 0.1.0.0
 Copyright c 2023 Akira Sugiura
@@ -74,9 +75,11 @@ Copyright c 2023 Akira Sugiura
 
 ■手順
 1. `Init` モードを指定したコマンドを投入します：  
-```powershell
+
+```
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m init
 ```
+
 2. すると、以下の「初期化モード」画面が開くので、「設定」ボタンを押してください：  
 ![SetupForm](Images/GETTIN_tilde_1/SetupForm.png)
 3. 「JV-Link 設定」画面が開いたら、利用キーの設定を行ってください：  
@@ -93,9 +96,11 @@ PS C:\JVLinkToSQLite> .\jvlinktosqlite -m init
 
 ■手順
 1. `Exec` モードを指定したコマンドを投入します：  
-```powershell
+
+```
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 ```
+
 2. 処理が終わるまで待ちます。デフォルトでは、過去 1 年分の蓄積系データを取得します。実行環境によりますが、作者の環境<sup>※1</sup>では、データが全てダウンロードされている状態からでも 6～7分ほどかかりますので、しばらくお待ちください。
 3. 処理が終わると、`race.db` という名前で SQLite データベースが作成されます。
 
