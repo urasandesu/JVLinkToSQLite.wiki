@@ -21,7 +21,7 @@
 ![Prepare JVLinkToSQLite execution](Images/GETTIN_tilde_1/Prepare_JVLinkToSQLite_execution.png)
 5. オプション無しでコマンドを投入し、以下のようなヘルプ メッセージが表示されれば実行可能となります：
 
-```
+```powershell
 PS C:\JVLinkToSQLite> .\jvlinktosqlite
 JVLinkToSQLite 0.1.0.0
 Copyright c 2023 Akira Sugiura
@@ -76,7 +76,7 @@ Copyright c 2023 Akira Sugiura
 ■手順
 1. `Init` モードを指定したコマンドを投入します：  
 
-```
+```powershell
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m init
 ```
 
@@ -97,7 +97,7 @@ PS C:\JVLinkToSQLite> .\jvlinktosqlite -m init
 ■手順
 1. `Exec` モードを指定したコマンドを投入します：  
 
-```
+```powershell
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 ```
 
