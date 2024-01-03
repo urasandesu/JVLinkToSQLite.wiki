@@ -108,6 +108,8 @@ PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 
 作成されるデータベースの仕様については、[テーブルの仕様](https://github.com/urasandesu/JVLinkToSQLite/wiki/Table-Spec)をご参照ください。
 
+競馬ソフトを開発しており、JV-Data を JVLinkToSQLite によって変換させたいと考えている開発者の方は、[JVLinkToSQLite を使った競馬ソフトの開発](https://github.com/urasandesu/JVLinkToSQLite/wiki/DevHRSoftUsingJVLinkToSQLite)をご参照ください。
+
 
 
 ## アンインストール

@@ -563,7 +563,7 @@ P121DT16H4M48S
   除外するレコード種別 ID を設定します。各データ種別に含まれるレコード種別 ID の内、変換不要なものを指定します。例えば、デフォルトでは、セットアップデータ更新のデータ種別 `RACE` において、`H1`、`H6`、`O1`、`O2`、`O3`、`O4`、`O5`、`O6`、`WF` を除外しています。各レコード種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
 * DataSpecKey（JVKaisaiDateTimeKey/JVKaisaiDateTimeRangeKey）  
 データ種別検索キーを設定します。設定可能な子要素は、設定したデータ種別検索キーによって変わります。例えば、デフォルトでは、セットアップデータ更新のデータ種別 `RACE` において、開催日時単位のデータ種別検索キーを表す `JVKaisaiDateTimeKey` と、その子要素として最古の JV-Data 提供日時である `<KaisaiDateTime>1986-01-01T00:00:00</KaisaiDateTime>` が設定されます。
-* TimeIntervalUnit
+* TimeIntervalUnit  
 検索時間単位を文字列で設定します。詳細は、[蓄積系データ更新を表す動作設定詳細](#jvnormalupdatesetting)にある同名の要素をご参照ください。
 
 
@@ -594,7 +594,7 @@ P121DT16H4M48S
 速報系データ更新を表す動作設定詳細では無視されます。
 * DataSpecKey（JVRaceKey/JVKaisaiDateKey/JVRawKey）  
 データ種別検索キーを設定します。設定可能な子要素は、設定したデータ種別検索キーによって変わります。例えば、デフォルトでは、速報系データ更新のデータ種別 `0B12` において、開催日単位のデータ種別検索キーを表す `JVKaisaiDateKey` と、その子要素として `setting.xml` 生成日を示す `<KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>` が設定されます。
-* TimeIntervalUnit
+* TimeIntervalUnit  
 速報系データ更新を表す動作設定詳細では無視されます。
 
 
@@ -611,24 +611,24 @@ P121DT16H4M48S
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m defaultsetting
 ```
 
-2. `setting.xml` を開き、`/JVLinkToSQLiteSetting/Details/JVNormalUpdateSetting/IsEnabled` を `false` に、`/JVLinkToSQLiteSetting/Details/JVSetupDataUpdateSetting/IsEnabled` を `true` に変更し、保存します。
+2. `setting.xml` を開き、セットアップデータ更新のみを有効化（`/JVLinkToSQLiteSetting/Details/JVNormalUpdateSetting/IsEnabled` を `false` に、`/JVLinkToSQLiteSetting/Details/JVSetupDataUpdateSetting/IsEnabled` を `true` に変更）し、保存します。
 3. `Exec` モードを指定したコマンドを投入し、セットアップデータを変換します：  
 
 ```powershell
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 ```
 
-4. 処理が終わるまで待ちます（30 分程度）。終わったら、`setting.xml` を開き、`/JVLinkToSQLiteSetting/Details/JVNormalUpdateSetting/IsEnabled` を `true` に、`/JVLinkToSQLiteSetting/Details/JVSetupDataUpdateSetting/IsEnabled` を `false` に、`/JVLinkToSQLiteSetting/JVRealTimeDataUpdateSetting/IsEnabled` を `true` に変更し、保存します。
+4. 処理が終わるまで待ちます（30 分程度）。終わったら、`setting.xml` を開き、蓄積系データ更新と速報系データ更新を有効化（`/JVLinkToSQLiteSetting/Details/JVNormalUpdateSetting/IsEnabled` を `true` に、`/JVLinkToSQLiteSetting/Details/JVSetupDataUpdateSetting/IsEnabled` を `false` に、`/JVLinkToSQLiteSetting/JVRealTimeDataUpdateSetting/IsEnabled` を `true` に変更）し、保存します。
 
 ■予想したいレースの前日に・・
-1. `setting.xml` を開き、`/JVLinkToSQLiteSetting/JVRealTimeDataUpdateSetting/*` を `<KaisaiDate>[^<]+</KaisaiDate>` で検索し、`<KaisaiDate>＜対象レースの開催日＞</KaisaiDate>`（例．`<KaisaiDate>2024-01-06T00:00:00+09:00</KaisaiDate>`）に変更し、保存します。
+1. `setting.xml` を開き、速報系データ更新を対象レース開催日に設定（`/JVLinkToSQLiteSetting/JVRealTimeDataUpdateSetting/*` を正規表現 `<KaisaiDate>[^<]+</KaisaiDate>` 等で検索し、`<KaisaiDate>＜対象レースの開催日＞</KaisaiDate>`（例．`<KaisaiDate>2024-01-06T00:00:00+09:00</KaisaiDate>`）に変更）し、保存します。
 2. `Exec` モードを指定したコマンドを投入し、蓄積系データ、速報系データを変換します：  
 
 ```powershell
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 ```
 
-3. ご自分で実装された予想理論のソフトに変換した情報を流し込み、前日予想をします。
+3. 処理が終わるまで待ちます（初回は 6～7 分程度、以降は 1 分程度）。終わったら、ご自分で実装された予想理論のソフトに変換した情報を流し込み、前日予想をします。
 
 ■予想したいレースの直前に・・
 1. 馬体重が発表されたタイミングで `Exec` モードを指定したコマンドを投入し、速報系データを変換します：  
@@ -637,5 +637,5 @@ PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 ```
 
-2. ご自分で実装された予想理論のソフトに変換した情報を流し込み、最終予想をします。
+2. 処理が終わるまで待ちます（十数秒程度）。終わったら、ご自分で実装された予想理論のソフトに変換した情報を流し込み、最終予想をします。
 
