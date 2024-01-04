@@ -611,17 +611,39 @@ P121DT16H4M48S
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m defaultsetting
 ```
 
-2. `setting.xml` を開き、セットアップデータ更新のみを有効化（`/JVLinkToSQLiteSetting/Details/JVNormalUpdateSetting/IsEnabled` を `false` に、`/JVLinkToSQLiteSetting/Details/JVSetupDataUpdateSetting/IsEnabled` を `true` に変更）し、保存します。
+2. 以下のコマンドを投入し、セットアップデータ更新のみを有効化します。
+
+```powershell
+PS C:\JVLinkToSQLite> .\jvlinktosqlite setting -x '/JVLinkToSQLiteSetting/Details/JVNormalUpdateSetting/IsEnabled' -v 'false' -f
+・・・略
+PS C:\JVLinkToSQLite> .\jvlinktosqlite setting -x '/JVLinkToSQLiteSetting/Details/JVSetupDataUpdateSetting/IsEnabled' -v 'true' -f
+・・・略
+```
+
 3. `Exec` モードを指定したコマンドを投入し、セットアップデータを変換します：  
 
 ```powershell
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 ```
 
-4. 処理が終わるまで待ちます（30 分程度）。終わったら、`setting.xml` を開き、蓄積系データ更新と速報系データ更新を有効化（`/JVLinkToSQLiteSetting/Details/JVNormalUpdateSetting/IsEnabled` を `true` に、`/JVLinkToSQLiteSetting/Details/JVSetupDataUpdateSetting/IsEnabled` を `false` に、`/JVLinkToSQLiteSetting/JVRealTimeDataUpdateSetting/IsEnabled` を `true` に変更）し、保存します。
+4. 処理が終わるまで待ちます（30 分程度）。終わったら、以下のコマンドを投入し、蓄積系データ更新と速報系データ更新を有効化しておきます。
+
+```powershell
+PS C:\JVLinkToSQLite> .\jvlinktosqlite setting -x '/JVLinkToSQLiteSetting/Details/JVNormalUpdateSetting/IsEnabled' -v 'true' -f
+・・・略
+PS C:\JVLinkToSQLite> .\jvlinktosqlite setting -x '/JVLinkToSQLiteSetting/Details/JVSetupDataUpdateSetting/IsEnabled' -v 'false' -f
+・・・略
+PS C:\JVLinkToSQLite> .\jvlinktosqlite setting -x '/JVLinkToSQLiteSetting/Details/JVRealTimeDataUpdateSetting/IsEnabled' -v 'true' -f
+・・・略
+```
 
 ■予想したいレースの前日に・・
-1. `setting.xml` を開き、速報系データ更新を対象レース開催日に設定（`/JVLinkToSQLiteSetting/JVRealTimeDataUpdateSetting/*` を正規表現 `<KaisaiDate>[^<]+</KaisaiDate>` 等で検索し、`<KaisaiDate>＜対象レースの開催日＞</KaisaiDate>`（例．`<KaisaiDate>2024-01-06T00:00:00+09:00</KaisaiDate>`）に変更）し、保存します。
+1. 以下のコマンドを投入し、速報系データ更新を対象レース開催日に設定します：
+
+```powershell
+PS C:\JVLinkToSQLite> .\jvlinktosqlite setting -x '/JVLinkToSQLiteSetting/Details/JVRealTimeDataUpdateSetting/DataSpecSettings/JVDataSpecSetting/JVKaisaiDateKey/KaisaiDate' -v "$([datetime]::Today.AddDays(1).ToString('s'))" -f
+```
+
 2. `Exec` モードを指定したコマンドを投入し、蓄積系データ、速報系データを変換します：  
 
 ```powershell
