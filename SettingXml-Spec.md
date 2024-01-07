@@ -515,21 +515,21 @@
 
 ###### JVDataSpecSetting
 * IsEnabled  
-このデータ種別に関する動作設定を有効化するかどうかを設定します。`true` もしくは `false` が設定できます。デフォルト `true` です。
+このデータ種別に関する動作設定を有効化するかどうかを設定します。`true` もしくは `false` が設定できます。データ種別 ID が `TOKU`、`RACE`、`DIFF`、`BLOD`、`SLOP`、`WOOD`、`YSCH`、`HOSE`、`HOYU`、`COMM`、`MING`、`DIFN`、`BLDN`、`HOSN` のものはデフォルト `true`、`SNAP`、`SNPN` のものはデフォルト `false` です。
 * DataSpec  
 データ種別 ID を設定します。`TOKU`、`RACE`、`DIFF`、`BLOD`、`SNAP`、`SLOP`、`WOOD`、`YSCH`、`HOSE`、`HOYU`、`COMM`、`MING`、`DIFN`、`BLDN`、`SNPN`、`HOSN` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
 * ExcludedRecordSpecs  
 除外するレコード種別 ID の要素のリストとして設定します。設定可能な要素は、`string` です。
   * string  
-  除外するレコード種別 ID を設定します。各データ種別に含まれるレコード種別 ID の内、変換不要なものを指定します。例えば、デフォルトでは、蓄積系データ更新のデータ種別 `RACE` において、`H1`、`H6`、`O1`、`O2`、`O3`、`O4`、`O5`、`O6`、`WF` を除外しています。各レコード種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
+  除外するレコード種別 ID を設定します。各データ種別に含まれるレコード種別 ID の内、変換不要なものを指定します。デフォルトでは、蓄積系データ更新のデータ種別 ID `RACE` において、`H1`、`H6`、`O1`、`O2`、`O3`、`O4`、`O5`、`O6`、`WF` を除外しています。各レコード種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
 * DataSpecKey（JVKaisaiDateTimeKey/JVKaisaiDateTimeRangeKey）  
-データ種別検索キーを設定します。設定可能な子要素は、設定したデータ種別検索キーによって変わります。例えば、デフォルトでは、蓄積系データ更新のデータ種別 `RACE` において、開催日時単位のデータ種別検索キーを表す `JVKaisaiDateTimeKey` と、その子要素として `setting.xml` 生成日から 1 年前の開催日時を示す `<KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>` が設定されます。
+データ種別検索キーを設定します。設定可能な子要素は、設定したデータ種別検索キーによって変わります。例えば、デフォルトでは、データ種別 ID `RACE` において、開催日時単位のデータ種別検索キーを表す `JVKaisaiDateTimeKey` と、その子要素として `setting.xml` 生成日から 1 年前の開催日時を示す `<KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>` が設定されます。なお、この要素は、JVLinkToSQLite の実行時に `-u` を指定しない限り、最新の読み出し開始ポイント日時で自動的に更新されます。
 * TimeIntervalUnit  
-検索時間単位を文字列で設定します。文字列の形式は、W3C『XML Schema Part 2: Datatypes』の期間に関する勧告に準拠している必要がありますが、.NET の `XmlConvert` クラスを使えば、`TimeSpan` 値からの変換が可能です。例えば、PowerShell で 4 ヵ月を検索時間単位として取得するには、以下のようなコマンドを投入します：
+検索時間単位を文字列で設定します。JV-Link は、あまりに長い検索対象期間を指定するとパフォーマンスが劣化してしまう仕様のため、適宜期間を区切る必要があるのですが、その区切る単位がこの設定になります。デフォルトは 4 ヵ月です。文字列の形式は、W3C『XML Schema Part 2: Datatypes』の期間に関する勧告に準拠している必要があります。例えば、3 ヵ月を検索時間単位として設定するには、PowerShell で以下のようなコマンドを投入し、得られた出力を使ってください：
 
 ```powershell
-PS C:\> [System.Xml.XmlConvert]::ToString([timespan]::FromDays(121.67))
-P121DT16H4M48S
+PS C:\> [System.Xml.XmlConvert]::ToString([timespan]::FromDays(365.25/4))
+P91DT7H30M
 
 ```
 
@@ -554,7 +554,7 @@ P121DT16H4M48S
 
 ###### JVDataSpecSetting
 * IsEnabled  
-このデータ種別に関する動作設定を有効化するかどうかを設定します。`true` もしくは `false` が設定できます。デフォルト `true` です。
+このデータ種別に関する動作設定を有効化するかどうかを設定します。`true` もしくは `false` が設定できます。データ種別 ID が `RACE`、`DIFF`、`BLOD`、`SLOP`、`WOOD`、`YSCH`、`HOSE`、`HOYU`、`COMM`、`MING`、`DIFN`、`BLDN`、`HOSN` のものはデフォルト `true`、`SNAP`、`SNPN` のものはデフォルト `false` です。
 * DataSpec  
 データ種別 ID を設定します。`RACE`、`DIFF`、`BLOD`、`SNAP`、`SLOP`、`WOOD`、`YSCH`、`HOSE`、`HOYU`、`COMM`、`MING`、`DIFN`、`BLDN`、`SNPN`、`HOSN` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
 * ExcludedRecordSpecs  
@@ -587,7 +587,7 @@ P121DT16H4M48S
 
 ###### JVDataSpecSetting
 * IsEnabled  
-このデータ種別に関する動作設定を有効化するかどうかを設定します。`true` もしくは `false` が設定できます。デフォルト `true` です。
+このデータ種別に関する動作設定を有効化するかどうかを設定します。`true` もしくは `false` が設定できます。データ種別 ID が `0B12`、`0B15`、`0B11`、`0B14`、`0B13`、`0B17` のものはデフォルト `true`、`0B30`、`0B31`、`0B32`、`0B33`、`0B34`、`0B35`、`0B36`、`0B20`、`0B16`、`0B41`、`0B42`、`0B51` のものはデフォルト `false` です。
 * DataSpec  
 データ種別 ID を設定します。`0B12`、`0B15`、`0B30`、`0B31`、`0B32`、`0B33`、`0B34`、`0B35`、`0B36`、`0B20`、`0B11`、`0B14`、`0B16`、`0B13`、`0B17`、`0B41`、`0B42`、`0B51` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
 * ExcludedRecordSpecs  
