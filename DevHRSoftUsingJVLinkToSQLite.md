@@ -1,4 +1,4 @@
-ここでは、新しく競馬ソフトを開発する際、JVLinkToSQLite を使って JV-Data を SQLite データベースに変換し、ご自分で開発された予想理論のソフトで活用するための手順を説明します。
+ここでは、新しく競馬ソフトを開発する際、JVLinkToSQLite を使って JV-Data を SQLite データベースに変換し、活用するための手順を説明します。
 * ビルド手順
 * 設計のポイント
 
@@ -8,7 +8,7 @@
 ## ビルド手順
 ### 前提条件
 #### Visual Studio 2022 のインストール
-JVLinkToSQLite のビルドには、Visual Studio 2022 以降で、Professional エディション相当の機能を持つ開発環境が必要になります。競馬ソフトであれば、基本的に「個人開発」が想定される使用シナリオになるはずですので、[以下のページから無料のコミュニティ エディションを入手](https://visualstudio.microsoft.com/ja/vs/compare/)していただくことが可能です。
+JVLinkToSQLite のビルドには、Visual Studio 2022 以降で、Professional エディション相当の機能を持つ開発環境が必要になります。競馬ソフトであれば、基本的に「個人開発」が想定される使用シナリオになるはずですので、[こちらのページから無料のコミュニティ エディションを入手](https://visualstudio.microsoft.com/ja/vs/compare/)し、使用することが可能です。
 
 
 #### Chocolatey のインストール
@@ -24,6 +24,8 @@ Chocolatey のインストールが終わっていれば、以下の手順でイ
 PS C:\> choco install nuget.commandline -y
 ```
 
+[NuGet CLI リファレンス](https://learn.microsoft.com/ja-jp/nuget/reference/nuget-exe-cli-reference?tabs=windows) 等を参考にインストールし、パスを通しておく方法でもかまいません。
+
 
 #### 7-Zip のインストール
 Chocolatey のインストールが終わっていれば、以下の手順でインストール可能です：
@@ -33,6 +35,8 @@ Chocolatey のインストールが終わっていれば、以下の手順でイ
 ```powershell
 PS C:\> choco install 7zip -y
 ```
+
+[7-Zip の公式サイト](https://www.7-zip.org/)等からダウンロード、インストールしていただく方法でも可能です。
 
 
 #### 作者 ID/ソフトウェア IDの取得
@@ -125,30 +129,36 @@ PS C:\git\JVLinkToSQLite>
 
 ## 設計のポイント
 以下の理由から、JVLinkToSQLite は、ライセンスとして [GPLv3](https://github.com/urasandesu/JVLinkToSQLite?tab=GPL-3.0-1-ov-file#readme) を採用しています：
-* 「[JVLinkToSQLite とは](https://github.com/urasandesu/JVLinkToSQLite/wiki/Home)」に記載の通り、競馬ソフトの開発者が本来やりたいのは、予想理論の実装や支援機能の開発であり、独自性が強いデータを一般的な形式に変換することではありません。そういった共通的な機能は、誰でも再利用できるよう、オープン ソースになっているべきです。
-* しかし、オープン ソースな競馬ソフトにするには、不自由なソフトウェアライセンス部分<sup>※1</sup>が問題になります。コピー レフトではないオープン ソース ライセンスは、その条件の緩さからか、明確な区分けができません。これを解決するため、例えば、[MIT ライセンスに独自の条項を加えている方](https://github.com/kmycode/kmy-keiba/wiki/%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)もいらっしゃいますが、独自ライセンスは一般的な理解が定まりにくいリスクがあり、やはり標準的なライセンスで対応できることが望ましいです。
+* 「[JVLinkToSQLite とは](https://github.com/urasandesu/JVLinkToSQLite/wiki/Home)」に記載の通り、競馬ソフトの開発者が本来やりたいのは、予想理論の実装や支援機能の開発であり、独自性が強いデータを一般的な形式に変換することではないでしょう。そういった共通的な機能は、誰でも再利用できるよう、OSS になっていてほしいです。
+* しかし、OSS にするには、不自由なソフトウェア ライセンス部分<sup>※1</sup>が問題になります。コピー レフトではないオープン ソース ライセンスは、その条件の緩さからか、明確な両立ができません。これを解決するため、例えば、[MIT ライセンスに独自の条項を加えている方](https://github.com/kmycode/kmy-keiba/wiki/%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)などもいらっしゃいますが、独自ライセンスは一般的な理解が定まりにくいリスクがあり、やはり標準的なライセンスで対応できることが望ましいです。
 * この点、[GPLv3](https://github.com/urasandesu/JVLinkToSQLite?tab=GPL-3.0-1-ov-file#readme) では、こういう[不自由なライブラリを利用するソフトウェアを書く](https://www.gnu.org/licenses/gpl-faq.ja.html#FSWithNFLibs)ことも標準で考慮されており、[追加の許可を認める](https://www.gnu.org/licenses/gpl-faq.ja.html#GPLIncompatibleLibs)だけで、それが可能になるのです。
 
-ただ、[GPLv3](https://github.com/urasandesu/JVLinkToSQLite?tab=GPL-3.0-1-ov-file#readme) は、周知の通り「ウイルス性」や「ライセンス感染」などとまで呼ばれる強いコピー レフト性を持つライセンスです。もし、ご自分で実装される予定の予想理論のソフトを、GPL 以外のライセンス下でリリースしたい場合は、JVLinkToSQLite とそのソフトが、別々のプログラムであり続けるよう設計をお願いします<sup>※2</sup>。考慮が必要になる以下のポイントをまとめましたので、参考にしてください：
+ただ、[GPLv3](https://github.com/urasandesu/JVLinkToSQLite?tab=GPL-3.0-1-ov-file#readme) は、周知の通り「ウイルス性」や「ライセンス感染」などとまで呼ばれる強いコピー レフト性を持つライセンスです。もし、ご自分で実装される予定の競馬ソフトを、GPL 以外のライセンス下でリリースしたい場合は、JVLinkToSQLite とそのソフトが、別々のプログラムであり続けるよう設計をお願いします<sup>※2</sup>。考慮が必要になる以下のポイントをまとめましたので、参考にしてください：
 * プロジェクト構成
-* 実行時
-* 動作設定の更新時
-* SQLite データベースの使用時
+* インストール
+* 実行
+* 動作設定の更新
+* SQLite データベースの使用
 
 なお、具体的な例として、[JVLinkToSQLite を使った競馬ソフトのサンプル](https://github.com/urasandesu/HRSoftUsingJVLinkToSQLite)も公開していますので、併せて参考にしていただければと思います。
 
 
 
 ### プロジェクト構成
-「[GNUライセンスに関してよく聞かれる質問](https://www.gnu.org/licenses/gpl-faq.ja.html)」の「[「集積物」とそのほかの種類の「改変されたバージョン」の違いは何ですか?](https://www.gnu.org/licenses/gpl-faq.ja.html#MereAggregation)」にある通り、JVLinkToSQLite が、ご自分で実装される予定の予想理論のソフトにとって単なる「集積物」と見做せるのであれば、全体を GPL にする必要はありません。これを実現するには以下のような考慮をしておくと良いでしょう：
-* JVLinkToSQLite のソース コードを、自分のソフトの `*.sln` や `*.csproj` 内に混ぜ込まない
+「[GNUライセンスに関してよく聞かれる質問](https://www.gnu.org/licenses/gpl-faq.ja.html)」の「[「集積物」とそのほかの種類の「改変されたバージョン」の違いは何ですか?](https://www.gnu.org/licenses/gpl-faq.ja.html#MereAggregation)」にある通り、JVLinkToSQLite が、ご自分で実装される予定の競馬ソフトにとって単なる「集積物」と見做せるのであれば、全体を GPL にする必要はありません。これを実現するには以下のような考慮をしておくと良いでしょう：
+* JVLinkToSQLite のソース コードを、自分の競馬ソフトの `*.sln` や `*.csproj` 内に混ぜ込まない
   * 素のまま置いておくと、予期せず開いて内容を参照してしまうリスクがあるため、zip 等で固めてしまっておくのが吉
 * ビルド成果物を丸々配置する
-  * 内容の取捨選択をしようとすると、やはり内部構造を知ることになってしまうため、[上記手順](#手順)でできあがった自己解凍形式のファイルを丸々抱えてしまうと良い
+  * 内容の取捨選択をしようとすると、やはり内部構造を知り、後述の細かな制御をすることに繋がってしまうため、上記[手順](#手順)でできあがった自己解凍形式のファイルを、丸々抱えてしまうと良い
 
 
 
-### 実行時
+### インストール
+[プロジェクト構成](#プロジェクト構成)の通り、自己解凍形式のファイルを丸々抱えるのであれば、あとはどこかのタイミングでその exe をキックし、展開すればインストールは完了します。[サンプル](https://github.com/urasandesu/HRSoftUsingJVLinkToSQLite/blob/8b281d66333d877585f8a688ff9e4dacdcac2a86/HRSoftUsingJVLinkToSQLite/Form1.cs#L127)では、何かしらの処理をする前に毎回チェックする形にしていますが、ご自分の競馬ソフトのインストール スクリプトに混ぜ込む、初回起動時に処理する等でも良いかと思います。
+
+
+
+### 実行
 JVLinkToSQLite を「コマンドライン引数を使って実行し、標準出力をログ エリアに表示しつつ、終了を単純に待ち合わせる」ような形にすると良いでしょう。
 
 実行状況の進捗のわかりやすさのため、JVLinkToSQLite は多くの標準出力を吐き出しますので、「それを使えばもっと細かな制御を行えるのでは？」と考えてしまうかもしれませんが、それは避けてください。[プロジェクト構成](#プロジェクト構成)で挙げた [FAQ](https://www.gnu.org/licenses/gpl-faq.ja.html#MereAggregation) にも「コマンドライン引数が使われるときには、モジュールは通常別々のプログラム」「しかし、コミュニケーションが親密な場合は、より大規模なプログラムに結合されていると考えうる」旨の記載があります。
@@ -221,5 +231,5 @@ PRAGMA ENCODING = "UTF-8";
 =*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=
 
 ※1）開発に必要な [JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html) の「JV-Data構造体\C#版\JVData_Struct.cs」など。一般的に、[ライセンスなし](https://www.gnu.org/licenses/license-list.ja.html#NoLicense)と呼ばれる、OSS にできないものになる。  
-※2）ご自分で実装される予定のソフトも、GPL 下でリリースを予定されているのであれば、もちろん何も考える必要はありません！
+※2）もちろん、ご自分で実装される予定の競馬ソフトも GPL 下でリリースを予定されているのであれば、何も考える必要はありません！
 

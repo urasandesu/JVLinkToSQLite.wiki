@@ -650,7 +650,7 @@ PS C:\JVLinkToSQLite> .\jvlinktosqlite setting -x '/JVLinkToSQLiteSetting/Detail
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 ```
 
-3. 処理が終わるまで待ちます（初回は 6～7 分程度、以降は 1 分程度）。終わったら、ご自分で実装された予想理論のソフトに変換した情報を流し込み、前日予想をします。
+3. 処理が終わるまで待ちます（初回は 6～7 分程度、以降は 1 分程度）。終わったら、ご自分の競馬ソフトに変換した情報を流し込み、前日予想をします。
 
 ■予想したいレースの直前に・・
 1. 馬体重が発表されたタイミングで `Exec` モードを指定したコマンドを投入し、速報系データを変換します：  
@@ -659,5 +659,5 @@ PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 ```
 
-2. 処理が終わるまで待ちます（十数秒程度）。終わったら、ご自分で実装された予想理論のソフトに変換した情報を流し込み、最終予想をします。
+2. 処理が終わるまで待ちます（十数秒程度）。終わったら、ご自分の競馬ソフトに変換した情報を流し込み、最終予想をします。
 
