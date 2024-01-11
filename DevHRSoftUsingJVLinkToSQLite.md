@@ -46,7 +46,7 @@ PS C:\> choco install 7zip -y
 
 ### 手順
 1. JVLinkToSQLite のソース コードを clone するなどして取得します（以下、`C:\git\JVLinkToSQLite` フォルダに取得したものとして説明しています）。
-2. 「開発者コマンド プロンプト for VS 2022」を起動し、取得したフォルダに移動します：
+2. 「Developer Command Prompt for VS 2022」を起動し、取得したフォルダに移動します：
 
 ```cmd
 **********************************************************************
@@ -60,7 +60,7 @@ C:\git\JVLinkToSQLite>
 
 ```
 
-3. 「開発者コマンド プロンプト for VS 2022」内で PowerShell を起動します：
+3. 「Developer Command Prompt for VS 2022」内で PowerShell を起動します：
 
 ```powershell
 
@@ -154,7 +154,7 @@ PS C:\git\JVLinkToSQLite>
 
 
 ### インストール
-[プロジェクト構成](#プロジェクト構成)の通り、自己解凍形式のファイルを丸々抱えるのであれば、あとはどこかのタイミングでその exe をキックし、展開すればインストールは完了します。[サンプル](https://github.com/urasandesu/HRSoftUsingJVLinkToSQLite/blob/8b281d66333d877585f8a688ff9e4dacdcac2a86/HRSoftUsingJVLinkToSQLite/Form1.cs#L127)では、何かしらの処理をする前に毎回チェックする形にしていますが、ご自分の競馬ソフトのインストール スクリプトに混ぜ込む、初回起動時に処理する等でも良いかと思います。
+[プロジェクト構成](#プロジェクト構成)の通り、自己解凍形式のファイルを丸々抱えるのであれば、あとはどこかのタイミングでその exe をキックし、展開すればインストールは完了します。[サンプル](https://github.com/urasandesu/HRSoftUsingJVLinkToSQLite/blob/8b281d66333d877585f8a688ff9e4dacdcac2a86/HRSoftUsingJVLinkToSQLite/Form1.cs#L127)では、何かしらの処理をする前に毎回チェックする形にしていますが、インストール スクリプトに混ぜ込む、初回起動時に処理する等でも良いと思います。
 
 
 
@@ -203,12 +203,12 @@ int ExecuteProcess(string fileName, string arguments)
 ```
 
 
-### 動作設定の更新時
-[実行時](#実行時)と同様、コマンドライン引数経由で行ってください。[サンプルでやっている](https://github.com/urasandesu/HRSoftUsingJVLinkToSQLite/blob/8b281d66333d877585f8a688ff9e4dacdcac2a86/HRSoftUsingJVLinkToSQLite/Form1.cs#L146)通り、XPath によるノード選択と、`<` や `>` をエスケープしない更新機能を持っていますので、大抵のことはできると思います。
+### 動作設定の更新
+[実行時](#実行時)と同様、コマンドライン引数経由で行ってください。[サンプルでやっている](https://github.com/urasandesu/HRSoftUsingJVLinkToSQLite/blob/8b281d66333d877585f8a688ff9e4dacdcac2a86/HRSoftUsingJVLinkToSQLite/Form1.cs#L146)通り、JVLinkToSQLite は、XPath によるノード選択と、`<` や `>` をエスケープしない更新機能を持っていますので、大抵のことはできると思います。
 
 
 
-### SQLite データベースの使用時
+### SQLite データベースの使用
 JVLinkToSQLite は、パフォーマンス向上のため、以下のパラメータで SQLite データベースを操作します：
 
 ```
@@ -231,5 +231,5 @@ PRAGMA ENCODING = "UTF-8";
 =*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=
 
 ※1）開発に必要な [JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html) の「JV-Data構造体\C#版\JVData_Struct.cs」など。一般的に、[ライセンスなし](https://www.gnu.org/licenses/license-list.ja.html#NoLicense)と呼ばれる、OSS にできないものになる。  
-※2）もちろん、ご自分で実装される予定の競馬ソフトも GPL 下でリリースを予定されているのであれば、何も考える必要はありません！
+※2）もちろん、ご自分で実装される予定の競馬ソフトも GPL 下でリリースを予定されているのであれば、ここにあるようなめんどうなことは何も考える必要ありません！
 
