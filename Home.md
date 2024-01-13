@@ -18,7 +18,7 @@ JV-Data も、そのような独自性が強いデータの 1 つですが、JVL
 |[TARGET frontierJV](https://jra-van.jp/target/)               |V4.9.0                                                                                |CSV             |独自                     |フリー<br />ウェア|×                       |　                       |
 |[this_move](https://www.throwthedice.online/)                 |V4.9.0                                                                                |CSV, Excel      |独自                     |フリー<br />ウェア|×                       |　                       |
 
-幸いにも JVLinkToSQLite を選んでいただけた方は、[簡単な使い方](https://github.com/urasandesu/JVLinkToSQLite/wiki/Getting-Started)へお進みください。
+幸いにも JVLinkToSQLite を選んでいただけた方は、こちらの[簡単な使い方](https://github.com/urasandesu/JVLinkToSQLite/wiki/Getting-Started)をご覧ください。
 
 =*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=
 

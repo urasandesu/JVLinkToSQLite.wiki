@@ -39,8 +39,8 @@ PS C:\> choco install 7zip -y
 [7-Zip の公式サイト](https://www.7-zip.org/)等からダウンロード、インストールしていただく方法でも可能です。
 
 
-#### 作者 ID/ソフトウェア IDの取得
-[JRA-VAN データラボの「ソフト登録の流れ」](https://jra-van.jp/dlb/sdv/regflo.html)に従い、作者 ID/ソフトウェア IDを発行しておきます（未発行の場合でも手順は進められますが、最終的には発行した各種 ID をお使いください）。
+#### 作者 ID、ソフトウェア IDの取得
+[JRA-VAN データラボの「ソフト登録の流れ」](https://jra-van.jp/dlb/sdv/regflo.html)に従い、作者 ID とソフトウェア IDを発行しておきます（未発行の場合でも手順は進められますが、最終的には発行した各種 ID をお使いください）。
 
 
 
@@ -74,7 +74,7 @@ PS C:\git\JVLinkToSQLite>
 
 ```
 
-4. 以下のコマンドを投入し、公開鍵/秘密鍵を生成します：
+4. 以下のコマンドを投入し、公開鍵と秘密鍵<sup>※1</sup>を生成します：
 
 ```powershell
 PS C:\git\JVLinkToSQLite> $rsa = New-Object System.Security.Cryptography.RSACryptoServiceProvider
@@ -84,7 +84,7 @@ PS C:\git\JVLinkToSQLite>
 
 ```
 
-5. 発行した作者 ID/ソフトウェア ID/公開鍵（`public.txt` の内容）を指定し、`Build.ps1` を実行します：
+5. 発行した作者 IDとソフトウェア ID、公開鍵（`public.txt` の内容）を指定し、`Build.ps1` を実行します：
 
 ```powershell
 PS C:\git\JVLinkToSQLite> .\Build.ps1 -AuthorId '＜ここに作者 ID を指定＞' -SoftwareId '＜ここにソフトウェア ID を指定＞' -PublicKey '＜ここに公開鍵を指定＞'
@@ -95,7 +95,7 @@ PS C:\git\JVLinkToSQLite>
 
 ```
 
-なお、作者 ID/ソフトウェア ID が未発行の場合は、オプションを何も指定せずに、`Build.ps1` を実行してください：
+なお、作者 ID とソフトウェア ID が未発行の場合は、オプションを何も指定せずに、`Build.ps1` を実行してください：
 
 ```powershell
 PS C:\git\JVLinkToSQLite> .\Build.ps1
@@ -127,13 +127,14 @@ PS C:\git\JVLinkToSQLite>
 
 
 
+
 ## 設計のポイント
 以下の理由から、JVLinkToSQLite は、ライセンスとして [GPLv3](https://github.com/urasandesu/JVLinkToSQLite?tab=GPL-3.0-1-ov-file#readme) を採用しています：
 * 「[JVLinkToSQLite とは](https://github.com/urasandesu/JVLinkToSQLite/wiki/Home)」に記載の通り、競馬ソフトの開発者が本来やりたいのは、予想理論の実装や支援機能の開発であり、独自性が強いデータを一般的な形式に変換することではないでしょう。そういった共通的な機能は、誰でも再利用できるよう、OSS になっていてほしいです。
-* しかし、OSS にするには、不自由なソフトウェア ライセンス部分<sup>※1</sup>が問題になります。コピー レフトではないオープン ソース ライセンスは、その条件の緩さからか、明確な両立ができません。これを解決するため、例えば、[MIT ライセンスに独自の条項を加えている方](https://github.com/kmycode/kmy-keiba/wiki/%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)などもいらっしゃいますが、独自ライセンスは一般的な理解が定まりにくいリスクがあり、やはり標準的なライセンスで対応できることが望ましいです。
+* しかし、OSS にするには、不自由なソフトウェア ライセンス部分<sup>※2</sup>が問題になります。コピー レフトではないオープン ソース ライセンスは、その条件の緩さからか、明確な両立ができません。これを解決するため、例えば、[MIT ライセンスに独自の条項を加えている方](https://github.com/kmycode/kmy-keiba/wiki/%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)などもいらっしゃいますが、独自ライセンスは一般的な理解が定まりにくいリスクがあり、やはり標準的なライセンスで対応できることが望ましいです。
 * この点、[GPLv3](https://github.com/urasandesu/JVLinkToSQLite?tab=GPL-3.0-1-ov-file#readme) では、こういう[不自由なライブラリを利用するソフトウェアを書く](https://www.gnu.org/licenses/gpl-faq.ja.html#FSWithNFLibs)ことも標準で考慮されており、[追加の許可を認める](https://www.gnu.org/licenses/gpl-faq.ja.html#GPLIncompatibleLibs)だけで、それが可能になるのです。
 
-ただ、[GPLv3](https://github.com/urasandesu/JVLinkToSQLite?tab=GPL-3.0-1-ov-file#readme) は、周知の通り「ウイルス性」や「ライセンス感染」などとまで呼ばれる強いコピー レフト性を持つライセンスです。もし、ご自分で実装される予定の競馬ソフトを、GPL 以外のライセンス下でリリースしたい場合は、JVLinkToSQLite とそのソフトが、別々のプログラムであり続けるよう設計をお願いします<sup>※2</sup>。考慮が必要になる以下のポイントをまとめましたので、参考にしてください：
+ただ、[GPLv3](https://github.com/urasandesu/JVLinkToSQLite?tab=GPL-3.0-1-ov-file#readme) は、周知の通り「ウイルス性」や「ライセンス感染」などとまで呼ばれる強いコピー レフト性を持つライセンスです。もし、ご自分で実装される予定の競馬ソフトを、GPL 以外のライセンス下でリリースしたい場合は、JVLinkToSQLite とそのソフトが、別々のプログラムであり続けるよう設計をお願いします<sup>※3</sup>。考慮が必要になる以下のポイントをまとめましたので、参考にしてください：
 * プロジェクト構成
 * インストール
 * 実行
@@ -154,7 +155,7 @@ PS C:\git\JVLinkToSQLite>
 
 
 ### インストール
-[プロジェクト構成](#プロジェクト構成)の通り、自己解凍形式のファイルを丸々抱えるのであれば、あとはどこかのタイミングでその exe をキックし、展開すればインストールは完了します。[サンプル](https://github.com/urasandesu/HRSoftUsingJVLinkToSQLite/blob/8b281d66333d877585f8a688ff9e4dacdcac2a86/HRSoftUsingJVLinkToSQLite/Form1.cs#L127)では、何かしらの処理をする前に毎回チェックする形にしていますが、インストール スクリプトに混ぜ込む、初回起動時に処理する等でも良いと思います。
+[プロジェクト構成](#プロジェクト構成)に従い、自己解凍形式のファイルを丸々抱えるのであれば、あとはどこかのタイミングでその exe をキックし、展開すればインストールは完了します。[サンプル](https://github.com/urasandesu/HRSoftUsingJVLinkToSQLite/blob/8b281d66333d877585f8a688ff9e4dacdcac2a86/HRSoftUsingJVLinkToSQLite/Form1.cs#L127)では、何かしらの処理をする前に毎回チェックする形にしていますが、インストール スクリプトに混ぜ込む、初回起動時に処理する等でも良いと思います。
 
 
 
@@ -230,6 +231,16 @@ PRAGMA ENCODING = "UTF-8";
 
 =*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=
 
-※1）開発に必要な [JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html) の「JV-Data構造体\C#版\JVData_Struct.cs」など。一般的に、[ライセンスなし](https://www.gnu.org/licenses/license-list.ja.html#NoLicense)と呼ばれる、OSS にできないものになる。  
-※2）もちろん、ご自分で実装される予定の競馬ソフトも GPL 下でリリースを予定されているのであれば、ここにあるようなめんどうなことは何も考える必要ありません！
+※1）公開鍵は、公にするとあまりよろしくない情報を標準出力する際の暗号化に使われています。出力された行が `Encrypted ～` のようになっていたら、以下の PowerShell スクリプトのように、秘密鍵を使って復号化が可能です：
+```powershell
+$str = '…ここに暗号化された結果を入力…'
+
+$rsa = New-Object System.Security.Cryptography.RSACryptoServiceProvider
+$rsa.FromXmlString('ここに秘密鍵（`private.txt` の内容）を指定')
+$data = [Convert]::FromBase64String($str)
+$decryptedData = $rsa.Decrypt($data, $true)
+[System.Text.Encoding]::UTF8.GetString($decryptedData)
+```
+※2）開発に必要な [JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html) の「JV-Data構造体\C#版\JVData_Struct.cs」など。一般的に、[ライセンスなし](https://www.gnu.org/licenses/license-list.ja.html#NoLicense)と呼ばれる、OSS にできないものになります。  
+※3）もちろん、ご自分で実装される予定の競馬ソフトも GPL 下でリリースを予定されているのであれば、ここにあるようなめんどう事を考える必要ありません！
 
