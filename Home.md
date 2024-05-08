@@ -14,7 +14,9 @@ JV-Data も、そのような独自性が強いデータの 1 つですが、JVL
 |[EveryDB2](https://everydb.iwinz.net/)                        |V4.8.0.2                                                                              |SQLserver, Access, <br />Oracle, PostgreSQL, <br />SQLite, MySQL, <br />EXCEL, MariaDB|JV-Data<br />相当        |フリー<br />ウェア|×                       |2023/1/12以降<br />更新無し   |
 |[JV2Mongo](https://bitbucket.org/Satachito/jv2mongo/wiki/Home)|V4.9.0                                                                                |MongoDB         |JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
 |[KeiBa DataBase Server](http://www.team-nave.com/)            |V4.9.0                                                                                |Firebird        |JV-Data<br />相当        |シェア<br />ウェア<br />2,200 円<br />（税込）|×                       |2024/12/31<br />サポート終了予定|
+|[mykeibadb](https://keough.watson.jp/)                        |V4.9.0                                                                                |MySQL           |JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
 |[PC-KEIBA Database](https://pc-keiba.com/)                    |V4.9.0                                                                                |PostgreSQL      |JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
+|[SaraD](https://sarad4keiba.blogspot.com/)                    |V4.9.0                                                                                |SQLite          |JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
 |[TARGET frontierJV](https://jra-van.jp/target/)               |V4.9.0                                                                                |CSV             |独自                     |フリー<br />ウェア|×                       |　                       |
 |[this_move](https://www.throwthedice.online/)                 |V4.9.0                                                                                |CSV, Excel      |独自                     |フリー<br />ウェア|×                       |　                       |
 
@@ -22,5 +24,5 @@ JV-Data も、そのような独自性が強いデータの 1 つですが、JVL
 
 =*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=
 
-※1）2023/08/07～2023/12/17 の期間で、JRA-VAN データラボが紹介していたソフトの内、[掲載希望コーナーが「データベース」](https://jra-van.jp/dlb/#db)であり、マニュアルに変換後のデータ仕様が掲載されていたもの。  
+※1）2023/12/17～2024/05/08 の期間で、JRA-VAN データラボが紹介していたソフトの内、[掲載希望コーナーが「データベース」](https://jra-van.jp/dlb/#db)であり、マニュアルに変換後のデータ仕様が掲載されていたもの。  
 ※2）「JV-Data相当」＝JV-Data の情報をなるべくそのままデータベース化しようとしているもの、「独自」＝ソフトで使う独自形式がまずあり、それを汎用データ形式でエクスポート可能にしているもの
