@@ -19,7 +19,7 @@ JV-Data も、そのような独自性が強いデータの 1 つですが、JVL
 |[SaraD](https://sarad4keiba.blogspot.com/)                    |V4.9.0                                                                                |SQLite          |JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
 |[TARGET frontierJV](https://jra-van.jp/target/)               |V4.9.0                                                                                |CSV             |独自                     |フリー<br />ウェア|×                       |　                       |
 |[this_move](https://www.throwthedice.online/)                 |V4.9.0                                                                                |CSV, Excel      |独自                     |フリー<br />ウェア|×                       |　                       |
-|[つくれます Access版 for JVDL](https://www5f.biglobe.ne.jp/~f-lap/index.htm)|V4.9.0                                                                  |Access          |JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
+|[つくれます Access版<br /> for JVDL](https://www5f.biglobe.ne.jp/~f-lap/index.htm)|V4.9.0                                                                  |Access          |JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
 
 幸いにも JVLinkToSQLite を選んでいただけた方は、こちらの[簡単な使い方](https://github.com/urasandesu/JVLinkToSQLite/wiki/Getting-Started)をご覧ください。
 
