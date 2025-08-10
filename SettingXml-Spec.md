@@ -11,7 +11,7 @@
           <IsEnabled>true</IsEnabled>
           <DataSpec>TOKU</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
           <TimeIntervalUnit>PT0S</TimeIntervalUnit>
         </JVDataSpecSetting>
@@ -30,15 +30,15 @@
             <string>WF</string>
           </ExcludedRecordSpecs>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>DIFF</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
           <TimeIntervalUnit>PT0S</TimeIntervalUnit>
         </JVDataSpecSetting>
@@ -46,47 +46,47 @@
           <IsEnabled>true</IsEnabled>
           <DataSpec>BLOD</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>SNAP</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>SLOP</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>WOOD</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>YSCH</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>HOSE</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
           <TimeIntervalUnit>PT0S</TimeIntervalUnit>
         </JVDataSpecSetting>
@@ -94,7 +94,7 @@
           <IsEnabled>true</IsEnabled>
           <DataSpec>HOYU</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
           <TimeIntervalUnit>PT0S</TimeIntervalUnit>
         </JVDataSpecSetting>
@@ -102,7 +102,7 @@
           <IsEnabled>true</IsEnabled>
           <DataSpec>COMM</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
           <TimeIntervalUnit>PT0S</TimeIntervalUnit>
         </JVDataSpecSetting>
@@ -110,15 +110,15 @@
           <IsEnabled>true</IsEnabled>
           <DataSpec>MING</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>DIFN</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
           <TimeIntervalUnit>PT0S</TimeIntervalUnit>
         </JVDataSpecSetting>
@@ -126,24 +126,24 @@
           <IsEnabled>true</IsEnabled>
           <DataSpec>BLDN</DataSpec>
           <JVKaisaiDateTimeRangeKey>
-            <KaisaiDateTimeFrom>2022-12-31T00:00:00+09:00</KaisaiDateTimeFrom>
-            <KaisaiDateTimeTo>2023-12-31T00:00:00+09:00</KaisaiDateTimeTo>
+            <KaisaiDateTimeFrom>2024-08-10T00:00:00+09:00</KaisaiDateTimeFrom>
+            <KaisaiDateTimeTo>2025-08-10T00:00:00+09:00</KaisaiDateTimeTo>
           </JVKaisaiDateTimeRangeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>SNPN</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>HOSN</DataSpec>
           <JVKaisaiDateTimeKey>
-            <KaisaiDateTime>2022-12-31T00:00:00+09:00</KaisaiDateTime>
+            <KaisaiDateTime>2024-08-10T00:00:00+09:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
           <TimeIntervalUnit>PT0S</TimeIntervalUnit>
         </JVDataSpecSetting>
@@ -170,7 +170,7 @@
           <JVKaisaiDateTimeKey>
             <KaisaiDateTime>1986-01-01T00:00:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
@@ -186,15 +186,15 @@
           <JVKaisaiDateTimeKey>
             <KaisaiDateTime>1986-01-01T00:00:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>SNAP</DataSpec>
           <JVKaisaiDateTimeKey>
             <KaisaiDateTime>2004-01-01T00:00:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
@@ -202,7 +202,7 @@
           <JVKaisaiDateTimeKey>
             <KaisaiDateTime>2003-01-01T00:00:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
@@ -210,7 +210,7 @@
           <JVKaisaiDateTimeKey>
             <KaisaiDateTime>2021-07-27T00:00:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
@@ -218,7 +218,7 @@
           <JVKaisaiDateTimeKey>
             <KaisaiDateTime>2000-01-01T00:00:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
@@ -250,7 +250,7 @@
           <JVKaisaiDateTimeKey>
             <KaisaiDateTime>2001-09-01T00:00:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
@@ -266,15 +266,15 @@
           <JVKaisaiDateTimeKey>
             <KaisaiDateTime>2023-08-08T00:00:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>SNPN</DataSpec>
           <JVKaisaiDateTimeKey>
             <KaisaiDateTime>2023-08-08T00:00:00</KaisaiDateTime>
           </JVKaisaiDateTimeKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
@@ -294,189 +294,185 @@
           <IsEnabled>true</IsEnabled>
           <DataSpec>0B12</DataSpec>
           <JVKaisaiDateKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
           </JVKaisaiDateKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>0B15</DataSpec>
           <JVKaisaiDateKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
           </JVKaisaiDateKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B30</DataSpec>
           <JVRaceKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
             <JyoCD>01</JyoCD>
             <Kaiji>01</Kaiji>
             <Nichiji>01</Nichiji>
             <RaceNum>01</RaceNum>
           </JVRaceKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B31</DataSpec>
           <JVRaceKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
             <JyoCD>01</JyoCD>
             <Kaiji>01</Kaiji>
             <Nichiji>01</Nichiji>
             <RaceNum>01</RaceNum>
           </JVRaceKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B32</DataSpec>
           <JVRaceKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
             <JyoCD>01</JyoCD>
             <Kaiji>01</Kaiji>
             <Nichiji>01</Nichiji>
             <RaceNum>01</RaceNum>
           </JVRaceKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B33</DataSpec>
           <JVRaceKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
             <JyoCD>01</JyoCD>
             <Kaiji>01</Kaiji>
             <Nichiji>01</Nichiji>
             <RaceNum>01</RaceNum>
           </JVRaceKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B34</DataSpec>
           <JVRaceKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
             <JyoCD>01</JyoCD>
             <Kaiji>01</Kaiji>
             <Nichiji>01</Nichiji>
             <RaceNum>01</RaceNum>
           </JVRaceKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B35</DataSpec>
           <JVRaceKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
             <JyoCD>01</JyoCD>
             <Kaiji>01</Kaiji>
             <Nichiji>01</Nichiji>
             <RaceNum>01</RaceNum>
           </JVRaceKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B36</DataSpec>
           <JVRaceKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
             <JyoCD>01</JyoCD>
             <Kaiji>01</Kaiji>
             <Nichiji>01</Nichiji>
             <RaceNum>01</RaceNum>
           </JVRaceKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B20</DataSpec>
           <JVRaceKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
             <JyoCD>01</JyoCD>
             <Kaiji>01</Kaiji>
             <Nichiji>01</Nichiji>
             <RaceNum>01</RaceNum>
           </JVRaceKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>0B11</DataSpec>
           <JVKaisaiDateKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
           </JVKaisaiDateKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>0B14</DataSpec>
           <JVKaisaiDateKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
           </JVKaisaiDateKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B16</DataSpec>
           <JVRawKey>
             <BStr>hoge</BStr>
           </JVRawKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>0B13</DataSpec>
           <JVKaisaiDateKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
           </JVKaisaiDateKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
           <IsEnabled>true</IsEnabled>
           <DataSpec>0B17</DataSpec>
           <JVKaisaiDateKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
           </JVKaisaiDateKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B41</DataSpec>
           <JVRaceKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
             <JyoCD>01</JyoCD>
             <Kaiji>01</Kaiji>
             <Nichiji>01</Nichiji>
             <RaceNum>01</RaceNum>
           </JVRaceKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B42</DataSpec>
           <JVRaceKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
             <JyoCD>01</JyoCD>
             <Kaiji>01</Kaiji>
             <Nichiji>01</Nichiji>
             <RaceNum>01</RaceNum>
           </JVRaceKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
         <JVDataSpecSetting>
-          <IsEnabled>true</IsEnabled>
+          <IsEnabled>false</IsEnabled>
           <DataSpec>0B51</DataSpec>
-          <JVRaceKey>
-            <KaisaiDate>2023-12-31T00:00:00+09:00</KaisaiDate>
-            <JyoCD>01</JyoCD>
-            <Kaiji>01</Kaiji>
-            <Nichiji>01</Nichiji>
-            <RaceNum>01</RaceNum>
-          </JVRaceKey>
-          <TimeIntervalUnit>P121DT16H4M48S</TimeIntervalUnit>
+          <JVKaisaiDateKey>
+            <KaisaiDate>2025-08-10T00:00:00+09:00</KaisaiDate>
+          </JVKaisaiDateKey>
+          <TimeIntervalUnit>P121DT18H</TimeIntervalUnit>
         </JVDataSpecSetting>
       </DataSpecSettings>
     </JVRealTimeDataUpdateSetting>
@@ -585,7 +581,8 @@ P91DT7H30M
   各データ種別に含まれるレコード種別 ID の内、変換不要なものを指定します。例えば、デフォルトでは、セットアップデータ更新のデータ種別 `RACE` において、`H1` / `H6` / `O1` / `O2` / `O3` / `O4` / `O5` / `O6` / `WF` を除外しています。各レコード種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
 * DataSpecKey（JVKaisaiDateTimeKey / JVKaisaiDateTimeRangeKey）  
 データ種別検索キーを設定します。  
-設定可能な子要素は、設定したデータ種別検索キーが `JVKaisaiDateTimeKey` の場合は `KaisaiDateTime`、`JVKaisaiDateTimeRangeKey` の場合は、 `KaisaiDateTimeFrom` と `KaisaiDateTimeTo` が指定可能です。デフォルトでは、いずれのデータ種別検索キーであっても、提供されている最古からの JV-Data が取得できるようパラメータが設定されます。
+設定可能な子要素は、設定したデータ種別検索キーが `JVKaisaiDateTimeKey` の場合は `KaisaiDateTime`、`JVKaisaiDateTimeRangeKey` の場合は、 `KaisaiDateTimeFrom` と `KaisaiDateTimeTo` が指定可能です。デフォルトでは、いずれのデータ種別検索キーであっても、提供されている最古からの JV-Data が取得できるようパラメータが設定されます。  
+詳細は、[蓄積系データ更新を表す動作設定詳細](#jvnormalupdatesetting)にある同名の要素をご参照ください。
 * TimeIntervalUnit  
 検索時間単位を文字列で設定します。  
 詳細は、[蓄積系データ更新を表す動作設定詳細](#jvnormalupdatesetting)にある同名の要素をご参照ください。
@@ -623,7 +620,19 @@ P91DT7H30M
 速報系データ更新を表す動作設定詳細では無視されます。
 * DataSpecKey（JVRaceKey / JVKaisaiDateKey / JVRawKey）  
 データ種別検索キーを設定します。  
-設定可能な子要素は、設定したデータ種別検索キーが `JVKaisaiDateKey` の場合は `KaisaiDate`、`JVRaceKey` の場合は `KaisaiDate`、`JyoCD`、`Kaiji`、`Nichiji`、`RaceNum`、`JVRawKey` の場合は `BStr` が指定可能です。デフォルトでは、いずれのデータ種別検索キーであっても、ダミーの値が設定されますので、後述の[動作設定の変更運用例](#動作設定の変更運用例)などを参考に、有効な値へ更新してください。
+設定可能な子要素は、設定したデータ種別検索キーが `JVKaisaiDateKey` の場合は `KaisaiDate`、`JVRaceKey` の場合は `KaisaiDate`、`JyoCD`、`Kaiji`、`Nichiji`、`RaceNum`、`JVRawKey` の場合は `BStr` が指定可能です。デフォルトでは、いずれのデータ種別検索キーであっても、ダミーの値が設定されますので、後述の[動作設定の変更運用例](#動作設定の変更運用例)や[動作設定処理コマンド例](#動作設定処理コマンド例)などを参考に、有効な値へ更新してください。
+  * KaisaiDate  
+  要求キー：開催日単位/レース毎向けの日付を設定します。
+  * JyoCD  
+  要求キー：レース毎向けの場コードを設定します。
+  * Kaiji  
+  要求キー：レース毎向けの回次を設定します。
+  * Nichiji  
+  要求キー：レース毎向けの日次を設定します。
+  * RaceNum  
+  要求キー：レース毎向けのレース番号を設定します。
+  * BStr  
+  要求キー：変更情報単位向けのパラメータを設定します。イベント発生時に自動的に書き換えられるもののため、デフォルトのままで構いません。
 * TimeIntervalUnit  
 速報系データ更新を表す動作設定詳細では無視されます。
 
@@ -690,4 +699,63 @@ PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 ```
 
 2. 処理が終わるまで待ちます（十数秒程度）。終わったら、ご自分の競馬ソフトに変換した情報を流し込み、最終予想をします。
+
+
+
+
+
+## 動作設定処理コマンド例
+ここでは、動作設定処理を行うためのコマンドの例を記載しています。
+
+
+
+
+
+### 全ての動作設定の有効化・無効化
+```powershell
+# 有効化
+.\jvlinktosqlite setting -x "//IsEnabled" -v "true" -f
+
+# 無効化
+.\jvlinktosqlite setting -x "//IsEnabled" -v "false" -f
+```
+
+
+
+
+
+### 速報系データ更新を表す動作設定詳細の有効化・無効化
+```powershell
+# 有効化
+.\jvlinktosqlite setting -x "//JVRealTimeDataUpdateSetting/IsEnabled" -v "true" -f
+
+# 無効化
+.\jvlinktosqlite setting -x "//JVRealTimeDataUpdateSetting/IsEnabled" -v "false" -f
+```
+
+
+
+
+
+### 速報系データ更新を表す動作設定詳細のデータ種別：速報レース情報(成績確定後）に関する動作設定の有効化・要求キーの設定
+```powershell
+# 有効化
+.\jvlinktosqlite setting -x "//JVRealTimeDataUpdateSetting/DataSpecSettings/JVDataSpecSetting[DataSpec='0B12']/IsEnabled" -v "true" -f
+
+# 要求キー：開催日単位向けとして、2025/8/3 を設定
+.\jvlinktosqlite setting -x "//JVRealTimeDataUpdateSetting/DataSpecSettings/JVDataSpecSetting[DataSpec='0B12']/JVKaisaiDateKey" -v "<KaisaiDate>$(([datetime]'2025/8/3').ToString('s'))</KaisaiDate>" -f
+```
+
+
+
+
+
+### 速報系データ更新を表す動作設定詳細のデータ種別：速報オッズ(全賭式)に関する動作設定の有効化・要求キーの設定
+```powershell
+# 有効化
+.\jvlinktosqlite setting -x "//JVRealTimeDataUpdateSetting/DataSpecSettings/JVDataSpecSetting[DataSpec='0B30']/IsEnabled" -v "true" -f
+
+# 要求キー：レース毎向けとして、2025/8/3 1回札幌4日目11R を設定
+.\jvlinktosqlite setting -x "//JVRealTimeDataUpdateSetting/DataSpecSettings/JVDataSpecSetting[DataSpec='0B30']/JVRaceKey" -v "<KaisaiDate>$(([datetime]'2025/8/3').ToString('s'))</KaisaiDate><JyoCD>01</JyoCD><Kaiji>01</Kaiji><Nichiji>04</Nichiji><RaceNum>11</RaceNum>" -f
+```
 
