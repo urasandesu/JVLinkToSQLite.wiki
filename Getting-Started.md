@@ -110,6 +110,18 @@ PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 
 競馬ソフトを開発しており、JVLinkToSQLite によって JV-Data を SQLite データベース変換させたいと考えている開発者の方は、[JVLinkToSQLite を使った競馬ソフトの開発](https://github.com/urasandesu/JVLinkToSQLite/wiki/DevHRSoftUsingJVLinkToSQLite)をご参照ください。
 
+他のコマンドを確認したい場合は、以下のようなヘルプのオプションを指定したコマンドを投入してください：
+```powershell
+# 全体のヘルプを表示
+.\jvlinktosqlite --help
+
+# メイン処理のヘルプを表示
+.\jvlinktosqlite main --help
+
+# 動作設定処理のヘルプを表示
+.\jvlinktosqlite setting --help
+```
+
 
 
 ## アンインストール
