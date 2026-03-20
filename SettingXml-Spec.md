@@ -498,6 +498,17 @@
 
 
 
+#### ※IsEnabled の判定ルール
+動作設定の実行判定は `IsEnabled` で行いますが、これは **更新カテゴリとデータ種別の 2 段階** かつ **各更新カテゴリで独立** で行います。
+
+- 更新カテゴリの `IsEnabled` が `false` の場合、配下の `DataSpecSettings` の設定値に関わらず、その更新カテゴリの処理は実行されません。
+- 更新カテゴリの `IsEnabled` が `true` の場合のみ、配下の `JVDataSpecSetting` の `IsEnabled` が参照されます。
+- 同じ `DataSpec` の ID が複数の更新カテゴリに存在する場合、カテゴリごとに独立して判定されます。
+- そのため、ある更新カテゴリで `DataSpec` を `false` にしても、別の更新カテゴリで同じ `DataSpec` が `true` なら、結果としてその `DataSpec` のデータが取得されることがあります。
+
+
+
+
 #### JVNormalUpdateSetting
 蓄積系データ更新を表す動作設定詳細です。  
 本動作設定詳細が制御するデータは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（１）蓄積系データ」として掲載されているものが該当します。
@@ -505,8 +516,11 @@
 
 
 ##### IsEnabled
-この動作設定詳細を有効化するかどうかを設定します。  
-`true` もしくは `false` が設定できます。蓄積系データ更新を表す動作設定詳細では、デフォルト `true` です。
+この動作設定詳細（蓄積系データ更新カテゴリ）を有効化するかどうかを設定します。  
+`true` もしくは `false` が設定できます。  
+`false` の場合、配下の `DataSpecSettings` の設定値に関わらず、蓄積系データ更新カテゴリの処理は実行されません。  
+`true` の場合のみ、配下の `JVDataSpecSetting` の `IsEnabled` が参照されます。  
+蓄積系データ更新を表す動作設定詳細では、デフォルト `true` です。
 
 
 ##### DataSpecSettings
@@ -516,7 +530,10 @@
 ###### JVDataSpecSetting
 * IsEnabled  
 このデータ種別に関する動作設定を有効化するかどうかを設定します。  
-`true` もしくは `false` が設定できます。データ種別 ID が `TOKU` / `RACE` / `DIFF` / `BLOD` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `HOSN` のものはデフォルト `true`、`SNAP` / `SNPN` のものはデフォルト `false` です。
+`true` もしくは `false` が設定できます。  
+この設定は、所属する更新カテゴリの `IsEnabled` が `true` のときのみ有効です。  
+また、この設定は所属カテゴリ内でのみ評価されます。同じ `DataSpec` の ID が他の更新カテゴリで `true` の場合は、そちらのカテゴリで取得対象となります。  
+データ種別 ID が `TOKU` / `RACE` / `DIFF` / `BLOD` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `HOSN` のものはデフォルト `true`、`SNAP` / `SNPN` のものはデフォルト `false` です。
 * DataSpec  
 データ種別 ID を設定します。  
 `TOKU` / `RACE` / `DIFF` / `BLOD` / `SNAP` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `SNPN` / `HOSN` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（１）蓄積系データ」をご参照ください。
@@ -561,8 +578,11 @@ P91DT7H30M
 
 
 ##### IsEnabled
-この動作設定詳細を有効化するかどうかを設定します。  
-`true` もしくは `false` が設定できます。セットアップデータ更新を表す動作設定詳細では、デフォルト `false` です。
+この動作設定詳細（セットアップデータ更新カテゴリ）を有効化するかどうかを設定します。  
+`true` もしくは `false` が設定できます。  
+`false` の場合、配下の `DataSpecSettings` の設定値に関わらず、セットアップデータ更新カテゴリの処理は実行されません。  
+`true` の場合のみ、配下の `JVDataSpecSetting` の `IsEnabled` が参照されます。  
+セットアップデータ更新を表す動作設定詳細では、デフォルト `false` です。
 
 
 ##### DataSpecSettings
@@ -572,7 +592,10 @@ P91DT7H30M
 ###### JVDataSpecSetting
 * IsEnabled  
 このデータ種別に関する動作設定を有効化するかどうかを設定します。  
-`true` もしくは `false` が設定できます。データ種別 ID が `RACE` / `DIFF` / `BLOD` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `HOSN` のものはデフォルト `true`、`SNAP` / `SNPN` のものはデフォルト `false` です。
+`true` もしくは `false` が設定できます。  
+この設定は、所属する更新カテゴリの `IsEnabled` が `true` のときのみ有効です。  
+また、この設定は所属カテゴリ内でのみ評価されます。同じ `DataSpec` の ID が他の更新カテゴリで `true` の場合は、そちらのカテゴリで取得対象となります。  
+データ種別 ID が `RACE` / `DIFF` / `BLOD` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `HOSN` のものはデフォルト `true`、`SNAP` / `SNPN` のものはデフォルト `false` です。
 * DataSpec  
 データ種別 ID を設定します。  
 `RACE` / `DIFF` / `BLOD` / `SNAP` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `SNPN` / `HOSN` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（３）セットアップデータ」をご参照ください。
@@ -605,8 +628,11 @@ P91DT7H30M
 
 
 ##### IsEnabled
-この動作設定詳細を有効化するかどうかを設定します。  
-`true` もしくは `false` が設定できます。速報系データ更新を表す動作設定詳細では、デフォルト `false` です。
+この動作設定詳細（速報系データ更新カテゴリ）を有効化するかどうかを設定します。  
+`true` もしくは `false` が設定できます。  
+`false` の場合、配下の `DataSpecSettings` の設定値に関わらず、速報系データ更新カテゴリの処理は実行されません。  
+`true` の場合のみ、配下の `JVDataSpecSetting` の `IsEnabled` が参照されます。  
+速報系データ更新を表す動作設定詳細では、デフォルト `false` です。
 
 
 ##### DataSpecSettings
@@ -616,7 +642,10 @@ P91DT7H30M
 ###### JVDataSpecSetting
 * IsEnabled  
 このデータ種別に関する動作設定を有効化するかどうかを設定します。  
-`true` もしくは `false` が設定できます。データ種別 ID が `0B12` / `0B15` / `0B11` / `0B14` / `0B13` / `0B17` のものはデフォルト `true`、`0B30` / `0B31` / `0B32` / `0B33` / `0B34` / `0B35` / `0B36` / `0B20` / `0B16` / `0B41` / `0B42` / `0B51` のものはデフォルト `false` です。
+`true` もしくは `false` が設定できます。  
+この設定は、所属する更新カテゴリの `IsEnabled` が `true` のときのみ有効です。  
+また、この設定は所属カテゴリ内でのみ評価されます。同じ `DataSpec` の ID が他の更新カテゴリで `true` の場合は、そちらのカテゴリで取得対象となります。  
+データ種別 ID が `0B12` / `0B15` / `0B11` / `0B14` / `0B13` / `0B17` のものはデフォルト `true`、`0B30` / `0B31` / `0B32` / `0B33` / `0B34` / `0B35` / `0B36` / `0B20` / `0B16` / `0B41` / `0B42` / `0B51` のものはデフォルト `false` です。
 * DataSpec  
 データ種別 ID を設定します。  
 `0B12` / `0B15` / `0B30` / `0B31` / `0B32` / `0B33` / `0B34` / `0B35` / `0B36` / `0B20` / `0B11` / `0B14` / `0B16` / `0B13` / `0B17` / `0B41` / `0B42` / `0B51` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（２）速報系データ」をご参照ください。
