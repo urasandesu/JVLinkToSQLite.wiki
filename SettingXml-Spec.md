@@ -499,7 +499,8 @@
 
 
 #### JVNormalUpdateSetting
-蓄積系データ更新を表す動作設定詳細です。
+蓄積系データ更新を表す動作設定詳細です。  
+本動作設定詳細が制御するデータは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（１）蓄積系データ」として掲載されているものが該当します。
 
 
 
@@ -518,13 +519,13 @@
 `true` もしくは `false` が設定できます。データ種別 ID が `TOKU` / `RACE` / `DIFF` / `BLOD` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `HOSN` のものはデフォルト `true`、`SNAP` / `SNPN` のものはデフォルト `false` です。
 * DataSpec  
 データ種別 ID を設定します。  
-`TOKU` / `RACE` / `DIFF` / `BLOD` / `SNAP` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `SNPN` / `HOSN` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
+`TOKU` / `RACE` / `DIFF` / `BLOD` / `SNAP` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `SNPN` / `HOSN` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（１）蓄積系データ」をご参照ください。
 * ExcludedRecordSpecs  
 除外するレコード種別 ID の要素のリストとして設定します。  
 設定可能な要素は、`string` です。
   * string  
   除外するレコード種別 ID を設定します。  
-  各データ種別に含まれるレコード種別 ID の内、変換不要なものを指定します。デフォルトでは、蓄積系データ更新のデータ種別 ID `RACE` において、`H1` / `H6` / `O1` / `O2` / `O3` / `O4` / `O5` / `O6` / `WF` を除外しています。各レコード種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
+  各データ種別に含まれるレコード種別 ID の内、変換不要なものを指定します。デフォルトでは、蓄積系データ更新のデータ種別 ID `RACE` において、`H1` / `H6` / `O1` / `O2` / `O3` / `O4` / `O5` / `O6` / `WF` を除外しています。各レコード種別 ID が何を指すのかは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（１）蓄積系データ」をご参照ください。
 * DataSpecKey（JVKaisaiDateTimeKey / JVKaisaiDateTimeRangeKey）  
 データ種別検索キーを設定します。  
 設定可能な子要素は、設定したデータ種別検索キーが `JVKaisaiDateTimeKey` の場合は `KaisaiDateTime`、`JVKaisaiDateTimeRangeKey` の場合は、 `KaisaiDateTimeFrom` と `KaisaiDateTimeTo` が指定可能です。デフォルトでは、いずれのデータ種別検索キーであっても、直近 1 年分の JV-Data が取得できるようパラメータが設定されます。
@@ -536,6 +537,7 @@
   読み出し終了ポイント日時を設定します。
 * TimeIntervalUnit  
 検索時間単位を文字列で設定します。  
+読み出し開始ポイント日時から終了ポイント日時までの期間に対し、この検索時間単位が、自動的に反復して適用されます。  
 JV-Link は、あまりに長い検索対象期間を指定するとパフォーマンスが劣化してしまう仕様があるため、期間を適当な単位で区切る必要があるのですが、その単位がこの設定になります。デフォルトは 4 ヵ月です。文字列の形式は、W3C『XML Schema Part 2: Datatypes』の期間に関する勧告に準拠している必要があります。例えば、3 ヵ月を検索時間単位として設定するには、PowerShell で以下のようなコマンドを投入し、得られた出力を使ってください：
 
 ```powershell
@@ -553,7 +555,8 @@ P91DT7H30M
 
 
 #### JVSetupDataUpdateSetting
-セットアップデータ更新を表す動作設定詳細です。
+セットアップデータ更新を表す動作設定詳細です。  
+本動作設定詳細が制御するデータは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（３）セットアップデータ」として掲載されているものが該当します。
 
 
 
@@ -572,13 +575,13 @@ P91DT7H30M
 `true` もしくは `false` が設定できます。データ種別 ID が `RACE` / `DIFF` / `BLOD` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `HOSN` のものはデフォルト `true`、`SNAP` / `SNPN` のものはデフォルト `false` です。
 * DataSpec  
 データ種別 ID を設定します。  
-`RACE` / `DIFF` / `BLOD` / `SNAP` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `SNPN` / `HOSN` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
+`RACE` / `DIFF` / `BLOD` / `SNAP` / `SLOP` / `WOOD` / `YSCH` / `HOSE` / `HOYU` / `COMM` / `MING` / `DIFN` / `BLDN` / `SNPN` / `HOSN` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（３）セットアップデータ」をご参照ください。
 * ExcludedRecordSpecs  
 除外するレコード種別 ID の要素のリストとして設定します。  
 設定可能な要素は、`string` です。
   * string  
   除外するレコード種別 ID を設定します。  
-  各データ種別に含まれるレコード種別 ID の内、変換不要なものを指定します。例えば、デフォルトでは、セットアップデータ更新のデータ種別 `RACE` において、`H1` / `H6` / `O1` / `O2` / `O3` / `O4` / `O5` / `O6` / `WF` を除外しています。各レコード種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
+  各データ種別に含まれるレコード種別 ID の内、変換不要なものを指定します。例えば、デフォルトでは、セットアップデータ更新のデータ種別 `RACE` において、`H1` / `H6` / `O1` / `O2` / `O3` / `O4` / `O5` / `O6` / `WF` を除外しています。各レコード種別 ID が何を指すのかは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（３）セットアップデータ」をご参照ください。
 * DataSpecKey（JVKaisaiDateTimeKey / JVKaisaiDateTimeRangeKey）  
 データ種別検索キーを設定します。  
 設定可能な子要素は、設定したデータ種別検索キーが `JVKaisaiDateTimeKey` の場合は `KaisaiDateTime`、`JVKaisaiDateTimeRangeKey` の場合は、 `KaisaiDateTimeFrom` と `KaisaiDateTimeTo` が指定可能です。デフォルトでは、いずれのデータ種別検索キーであっても、提供されている最古からの JV-Data が取得できるようパラメータが設定されます。  
@@ -596,7 +599,8 @@ P91DT7H30M
 
 
 #### JVRealTimeDataUpdateSetting
-速報系データ更新を表す動作設定詳細です。
+速報系データ更新を表す動作設定詳細です。  
+本動作設定詳細が制御するデータは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（２）速報系データ」として掲載されているものが該当します。
 
 
 
@@ -615,7 +619,7 @@ P91DT7H30M
 `true` もしくは `false` が設定できます。データ種別 ID が `0B12` / `0B15` / `0B11` / `0B14` / `0B13` / `0B17` のものはデフォルト `true`、`0B30` / `0B31` / `0B32` / `0B33` / `0B34` / `0B35` / `0B36` / `0B20` / `0B16` / `0B41` / `0B42` / `0B51` のものはデフォルト `false` です。
 * DataSpec  
 データ種別 ID を設定します。  
-`0B12` / `0B15` / `0B30` / `0B31` / `0B32` / `0B33` / `0B34` / `0B35` / `0B36` / `0B20` / `0B11` / `0B14` / `0B16` / `0B13` / `0B17` / `0B41` / `0B42` / `0B51` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[JRA-VAN Data Lab. SDK](https://jra-van.jp/dlb/sdv/sdk.html)に同梱されている「JV-Data 仕様書」のシート「データ種別一覧」などをご参照ください。
+`0B12` / `0B15` / `0B30` / `0B31` / `0B32` / `0B33` / `0B34` / `0B35` / `0B36` / `0B20` / `0B11` / `0B14` / `0B16` / `0B13` / `0B17` / `0B41` / `0B42` / `0B51` が設定できます。デフォルトでは全データ種別 ID 分の動作設定を生成します。各データ種別 ID が何を指すのかは、[ソフトウェア開発キット（SDK） - ドキュメント - JRA-VAN Data Lab.開発者コミュニティ](https://developer.jra-van.jp/t/topic/45)に掲載の「JV-Data 仕様書」において、「JVData データ種別一覧」として定義されたカテゴリの「（２）速報系データ」をご参照ください。
 * ExcludedRecordSpecs  
 速報系データ更新を表す動作設定詳細では無視されます。
 * DataSpecKey（JVRaceKey / JVKaisaiDateKey / JVRawKey）  
@@ -650,7 +654,7 @@ P91DT7H30M
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m defaultsetting
 ```
 
-2. 以下のコマンドを投入し、セットアップデータ更新のみを有効化します。
+2. 以下のコマンドを投入し、セットアップデータ更新のみを有効化します。`DefaultSetting` モードを指定して生成された `setting.xml` は、生成時の現在時刻をベースに適切な検索期間が設定されますので、これ以外のパラメータは、基本的に変更する必要はありません。
 
 ```powershell
 PS C:\JVLinkToSQLite> .\jvlinktosqlite setting -x '/JVLinkToSQLiteSetting/Details/JVNormalUpdateSetting/IsEnabled' -v 'false' -f
@@ -665,7 +669,7 @@ PS C:\JVLinkToSQLite> .\jvlinktosqlite setting -x '/JVLinkToSQLiteSetting/Detail
 PS C:\JVLinkToSQLite> .\jvlinktosqlite -m exec
 ```
 
-4. 処理が終わるまで待ちます（30 分程度）。終わったら、以下のコマンドを投入し、蓄積系データ更新と速報系データ更新を有効化しておきます。
+4. 処理が終わるまで待ちます（30～40 分程度；もし処理がすぐ終わる、逆に何時間も終わらない、終わったと思ったらデータが欠損していた……などの問題がありましたら、お手数ですが[こちらの典型的な実行例](https://github.com/user-attachments/files/26022019/jvlinktosqlite_-m_exe_result_20260316.zip)と見比べていただき、違っていそうな点をご連絡ください）。終わったら、以下のコマンドを投入し、蓄積系データ更新と速報系データ更新を有効化しておきます。
 
 ```powershell
 PS C:\JVLinkToSQLite> .\jvlinktosqlite setting -x '/JVLinkToSQLiteSetting/Details/JVNormalUpdateSetting/IsEnabled' -v 'true' -f
