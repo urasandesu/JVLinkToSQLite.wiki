@@ -162,7 +162,7 @@ PS C:\git\JVLinkToSQLite>
 ### 実行
 JVLinkToSQLite を「コマンドライン引数を使って実行し、標準出力をログ エリアに表示しつつ、終了を単純に待ち合わせる」ような形にすると良いでしょう。
 
-実行状況の進捗のわかりやすさのため、JVLinkToSQLite は多くの標準出力を吐き出しますので、「それを使えばもっと細かな制御を行えるのでは？」と考えてしまうかもしれませんが、それは避けてください。[プロジェクト構成](#プロジェクト構成)で挙げた [FAQ](https://www.gnu.org/licenses/gpl-faq.ja.html#MereAggregation) にも「コマンドライン引数が使われるときには、モジュールは通常別々のプログラム」「しかし、コミュニケーションが親密な場合は、より大規模なプログラムに結合されていると考えうる」旨の記載があります。
+実行状況の進捗のわかりやすさのため、JVLinkToSQLite は多くの標準出力を吐き出しますので、「それを使えばもっと細かな制御を行えるのでは？」と考えてしまうかもしれませんが、それは避けてください。[プロジェクト構成](#プロジェクト構成)で挙げた [FAQ](https://www.gnu.org/licenses/gpl-faq.ja.html#MereAggregation) にも「コマンドライン引数が使われるときには、モジュールは通常別々のプログラム」「しかし、コミュニケーションが親密な場合は、より大規模なプログラムに結合されていると考えうる」旨の記載があります。制御対象として利用するのは、[終了コード](https://github.com/urasandesu/JVLinkToSQLite/wiki/ExitCode-Spec)まで程度に抑えてください。
 
 ちなみに、この「コマンドライン引数を使って実行し、標準出力をログ エリアに表示しつつ、終了を単純に待ち合わせる」には、お決まりのイディオムがありますので、JVLinkToSQLite を使った競馬ソフトを作る際は、共通処理として一つ作っておくと便利です。以下は[サンプルの処理](https://github.com/urasandesu/HRSoftUsingJVLinkToSQLite/blob/8b281d66333d877585f8a688ff9e4dacdcac2a86/HRSoftUsingJVLinkToSQLite/Form1.cs#L212)から、そのイディオムを抜き出したものです：
 
