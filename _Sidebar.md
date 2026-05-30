@@ -81,3 +81,4 @@
   * [RT_WF_INFO テーブル](https://github.com/urasandesu/JVLinkToSQLite/wiki/RT_WF_INFO)
   * [SY_PROC_FILES テーブル](https://github.com/urasandesu/JVLinkToSQLite/wiki/SY_PROC_FILES)
 * [JVLinkToSQLite を使った競馬ソフトの開発](https://github.com/urasandesu/JVLinkToSQLite/wiki/DevHRSoftUsingJVLinkToSQLite)
+* [終了コードの仕様](https://github.com/urasandesu/JVLinkToSQLite/wiki/ExitCode-Spec)
