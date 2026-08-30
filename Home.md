@@ -15,6 +15,7 @@ JV-Data も、そのような独自性が強いデータの 1 つですが、JVL
 |--------------------------------------------------------------|--------------------------------------------------------------------------------------|----------------|-----------------------|----|------------------------|------------------------|
 |[JVLinkToSQLite](https://github.com/urasandesu/JVLinkToSQLite)|V4.9.0                                                                                |SQLite          |JV-Data<br />相当        |フリー<br />ウェア|大部分が<br />○             |　                       |
 |[EveryDB2](https://everydb.iwinz.net/)                        |V4.9.0                                                                                |SQLserver, Access, <br />Oracle, PostgreSQL, <br />SQLite, MySQL, <br />EXCEL, MariaDB|JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
+|[JV2AI](https://h-style.net/jv2ai/)                           |V4.9.0                                                                                |MySQL           |JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
 |[JV2Mongo](https://bitbucket.org/Satachito/jv2mongo/wiki/Home)|V4.9.0                                                                                |MongoDB         |JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
 |[JvLink To Importer](https://jvlink-importer.org/)            |V4.9.0                                                                                |PostgreSQL, MySQL, <br />MongoDB, DynamoDB|JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
 |[mykeibadb](https://keough.watson.jp/)                        |V4.9.0                                                                                |MySQL           |JV-Data<br />相当        |フリー<br />ウェア|×                       |　                       |
@@ -28,5 +29,5 @@ JV-Data も、そのような独自性が強いデータの 1 つですが、JVL
 
 =*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=
 
-※1）2024/08/18～2026/04/25 の期間で、JRA-VAN データラボが紹介していたソフトの内、[掲載希望コーナーが「データベース」](https://jra-van.jp/dlb/#db)であり、マニュアルに変換後のデータ仕様が掲載されていたもの。  
+※1）2026/04/25～2026/08/30 の期間で、JRA-VAN データラボが紹介していたソフトの内、[掲載希望コーナーが「データベース」](https://jra-van.jp/dlb/#db)であり、マニュアルに変換後のデータ仕様が掲載されていたもの。  
 ※2）「JV-Data相当」＝JV-Data の情報をなるべくそのままデータベース化しようとしているもの、「独自」＝ソフトで使う独自形式がまずあり、それを汎用データ形式でエクスポート可能にしているもの
